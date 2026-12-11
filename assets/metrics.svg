@@ -36,7 +36,7 @@ svg[viewBox="0,0 480,270"] { width: 52%; margin-top: -110px !important; }
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M7.998 14.5c2.832 0 5-1.98 5-4.5 0-1.463-.68-2.19-1.879-3.383l-.036-.037c-1.013-1.008-2.3-2.29-2.834-4.434-.322.256-.63.579-.864.953-.432.696-.621 1.58-.046 2.73.473.947.67 2.284-.278 3.232-.61.61-1.545.84-2.403.633a2.788 2.788 0 01-1.436-.874A3.21 3.21 0 003 10c0 2.53 2.164 4.5 4.998 4.5zM9.533.753C9.496.34 9.16.009 8.77.146 7.035.75 4.34 3.187 5.997 6.5c.344.689.285 1.218.003 1.5-.419.419-1.54.487-2.04-.832-.173-.454-.659-.762-1.035-.454C2.036 7.44 1.5 8.702 1.5 10c0 3.512 2.998 6 6.498 6s6.5-2.5 6.5-6c0-2.137-1.128-3.26-2.312-4.438-1.19-1.184-2.436-2.425-2.653-4.81z"/>
                             </svg>
-                            Current streak 5 days
+                            Current streak 6 days
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -60,7 +60,7 @@ svg[viewBox="0,0 480,270"] { width: 52%; margin-top: -110px !important; }
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path d="M10.896 2H8.75V.75a.75.75 0 00-1.5 0V2H5.104a.25.25 0 00-.177.427l2.896 2.896a.25.25 0 00.354 0l2.896-2.896A.25.25 0 0010.896 2zM8.75 15.25a.75.75 0 01-1.5 0V14H5.104a.25.25 0 01-.177-.427l2.896-2.896a.25.25 0 01.354 0l2.896 2.896a.25.25 0 01-.177.427H8.75v1.25zm-6.5-6.5a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5zM6 8a.75.75 0 01-.75.75h-.5a.75.75 0 010-1.5h.5A.75.75 0 016 8zm2.25.75a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5zM12 8a.75.75 0 01-.75.75h-.5a.75.75 0 010-1.5h.5A.75.75 0 0112 8zm2.25.75a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5z"/>
                             </svg>
-                            Average per day at ~3.01
+                            Average per day at ~3.19
                         </div>
                     </section>
                 </div>
@@ -2006,24 +2006,29 @@ svg[viewBox="0,0 480,270"] { width: 52%; margin-top: -110px !important; }
                         </g>
                         <g transform="translate(88.39999999999999, 52)">
                             <g transform="translate(0, 3.4897959183673466)">
-                                <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,4.510204081632653 0,3.5102040816326534 z"/>
-                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,3.5102040816326534 1.7,4.510204081632653 z"/>
+                                <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,4.510204081632653 0,3.5102040816326534 z"/>
+                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,3.5102040816326534 1.7,4.510204081632653 z"/>
                             </g>
                             <g transform="translate(-1.7, 5.163265306122449)">
-                                <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.836734693877551 0,2.836734693877551 z"/>
-                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.836734693877551 1.7,3.836734693877551 z"/>
+                                <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.836734693877551 0,2.836734693877551 z"/>
+                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.836734693877551 1.7,3.836734693877551 z"/>
                             </g>
-                            <g transform="translate(-3.4, 4.816326530612245)">
+                            <g transform="translate(-3.4, 4.387755102040816)">
                                 <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,5.183673469387755 0,4.183673469387755 z"/>
-                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,4.183673469387755 1.7,5.183673469387755 z"/>
+                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,5.612244897959184 0,4.612244897959184 z"/>
+                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,4.612244897959184 1.7,5.612244897959184 z"/>
                             </g>
                             <g transform="translate(-5.1, 6.36734693877551)">
+                                <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,4.63265306122449 0,3.63265306122449 z"/>
+                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,3.63265306122449 1.7,4.63265306122449 z"/>
+                            </g>
+                            <g transform="translate(-6.8, 6.204081632653061)">
                                 <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,4.63265306122449 0,3.63265306122449 z"/>
-                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,3.63265306122449 1.7,4.63265306122449 z"/>
+                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,5.795918367346939 0,4.795918367346939 z"/>
+                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,4.795918367346939 1.7,5.795918367346939 z"/>
                             </g>
                         </g>
                     </g>
@@ -2044,14 +2049,14 @@ svg[viewBox="0,0 480,270"] { width: 52%; margin-top: -110px !important; }
                         <rect x="0" y="0" width="920" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="296.82062525419764" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="296.82062525419764" y="0" width="256.3447859023764" height="8" fill="#b07219"/>
-                    <rect mask="url(#languages-bar)" x="553.165411156574" y="0" width="145.85630095682174" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="699.0217121133958" y="0" width="94.78601841726793" height="8" fill="#89e051"/>
-                    <rect mask="url(#languages-bar)" x="793.8077305306638" y="0" width="35.26283767008768" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="829.0705682007514" y="0" width="32.028081326625504" height="8" fill="#000080"/>
-                    <rect mask="url(#languages-bar)" x="861.0986495273769" y="0" width="31.70108664430754" height="8" fill="#5686a5"/>
-                    <rect mask="url(#languages-bar)" x="892.7997361716843" y="0" width="27.200263828315617" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="296.4171599854402" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="296.4171599854402" y="0" width="251.1904772794487" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="547.6076372648888" y="0" width="155.31909716595516" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="702.9267344308439" y="0" width="93.11100536127287" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="796.0377397921168" y="0" width="34.639689715620264" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="830.6774295077371" y="0" width="31.462096434798926" height="8" fill="#000080"/>
+                    <rect mask="url(#languages-bar)" x="862.1395259425359" y="0" width="31.140880245672996" height="8" fill="#5686a5"/>
+                    <rect mask="url(#languages-bar)" x="893.280406188209" y="0" width="26.719593811790915" height="8" fill="#f1e05a"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -2063,7 +2068,7 @@ svg[viewBox="0,0 480,270"] { width: 52%; margin-top: -110px !important; }
                                 TypeScript
                             </div>
                             <small>
-                                <div>32.26%</div>
+                                <div>32.22%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -2074,7 +2079,7 @@ svg[viewBox="0,0 480,270"] { width: 52%; margin-top: -110px !important; }
                                 HTML
                             </div>
                             <small>
-                                <div>3.83%</div>
+                                <div>3.77%</div>
                             </small>
                         </div>
                     </section>
@@ -2087,7 +2092,7 @@ svg[viewBox="0,0 480,270"] { width: 52%; margin-top: -110px !important; }
                                 Java
                             </div>
                             <small>
-                                <div>27.86%</div>
+                                <div>27.3%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -2098,7 +2103,7 @@ svg[viewBox="0,0 480,270"] { width: 52%; margin-top: -110px !important; }
                                 Lua
                             </div>
                             <small>
-                                <div>3.48%</div>
+                                <div>3.42%</div>
                             </small>
                         </div>
                     </section>
@@ -2111,7 +2116,7 @@ svg[viewBox="0,0 480,270"] { width: 52%; margin-top: -110px !important; }
                                 Python
                             </div>
                             <small>
-                                <div>15.85%</div>
+                                <div>16.88%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -2122,7 +2127,7 @@ svg[viewBox="0,0 480,270"] { width: 52%; margin-top: -110px !important; }
                                 GLSL
                             </div>
                             <small>
-                                <div>3.45%</div>
+                                <div>3.38%</div>
                             </small>
                         </div>
                     </section>
@@ -2135,7 +2140,7 @@ svg[viewBox="0,0 480,270"] { width: 52%; margin-top: -110px !important; }
                                 Shell
                             </div>
                             <small>
-                                <div>10.3%</div>
+                                <div>10.12%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -2146,7 +2151,7 @@ svg[viewBox="0,0 480,270"] { width: 52%; margin-top: -110px !important; }
                                 JavaScript
                             </div>
                             <small>
-                                <div>2.96%</div>
+                                <div>2.9%</div>
                             </small>
                         </div>
                     </section>
